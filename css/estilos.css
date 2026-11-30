@@ -61,7 +61,7 @@ body {
 
 .imagen-personaje {
   height: 380px;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 /* SECCION DEL VIDEOJUEGO */
